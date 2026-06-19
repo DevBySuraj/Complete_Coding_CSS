@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #but{
+            height: 25px;
+            width: 75px;
+            background-color: yellowgreen;
+            border: 2px solid black;
+            position: relative;
+            top: 50px;
+            left: 50px;
+
+            transition-property: all;
+            transition-duration: 100ms;
+            transition-timing-function: ease-in;
+            transition-delay: 0s;
+
+            animation: myanimation;
+            animation-duration: 5s;
+            animation-timing-function: ease-in-out;
+            animation-delay: 100ms;
+
+            animation-iteration-count: infinite;
+            animation-direction: alternate;
+        }
+
+        #but:hover{
+            transform: skew(40deg);
+            background-color: green;
+            color: white;
+        }
+
+        #but:active{
+            background-color: darkgreen;
+            transform: skew(89deg);
+        }
+
+        @keyframes myanimation{
+            0%{
+                left: 50px;
+            }
+            50%{
+                left: 450px;
+            }
+            60%{
+                left: 500px;
+            }
+            99%{
+                left: 880px;
+            }
+            100%{
+                left: 900px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <button id = "but">Click me</button>
+</body>
+</html>

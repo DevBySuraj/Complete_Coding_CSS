@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Background Colour</title>
+    <style>
+
+    *{
+        margin: 0;
+        padding: 0;
+    }
+    
+    #icon{
+        height: 50px;
+        width: 50px;
+        background-image: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAARMAAAC3CAMAAAAGjUrGAAAAclBMVEX///8AAAAfHx8KCgq6urrDw8NlZWXQ0NBTU1OVlZV0dHR5eXmRkZFLS0vt7e2zs7MzMzPJycmsrKzk5OScnJzz8/PX19fNzc3f399EREQ4ODjGxsZtbW1fX1+JiYkuLi6KiopGRkY9PT2kpKQvLy8TExOm26mSAAADIElEQVR4nO3YbV+yMBTAYSao+EjxpKkp6d33/4q3jE3YXES/Enzxv17FtsbhdNhGngcAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD5UlSZYNHcSTWG/i2SUab5KhA3kK2T6d/FsV4/XQgTyJTRoK8R5vh47jWeyPJyF2KflQtumbuBZIxGqqTI/XfIgwGDqOp5EvyoSMLlSIsk4/y4xMpkMH0kHWy6ng9b1MiFj2USLZcSdMu+Wtc/E5spzCmX0UOJ/uJy3sSf0wvvUKe9KSyGVf7stb+jNzwliWiLj82WO3WQsX/dgLZ29szHAdc+w06YvudvaqnHheWF2+NQpi5rrv48in9i3irdl7eqmdjPBLcdmwNyc9uCb1Raq623PiXVTDWF0XoscaKa2ud5t82StzYq5p5dHgaA8R5lu+u2/6iW31oohDeaFqxC7FR+qQk43RNNPBarJ0zsYYmZPffIHIQhPnpKrC63Gk18+ZH9fJ0c5JtXgUzab2nORRU+zctaLrBIGXn8y3qCflirabLZvSenWQOTG/KcrnnRstkbCrqT0nhbmOuE+kyVxXi3W3HqTO9U6XRnVsNLZMx3I3sZeU9pwsu+TE8wLVv/mi/4EmzqSoB3TvxSN7Dr9s/aivO+Sk2LxW9l+Mq45o4t3zen5zSkk8M8jKiao+V0784n4K2VEfszrk5JtvuKm6WVz+1PvLc6+KRZI52Wfrhnrch52t2wmjQ06i1hD067WtfhoN/j9FOye5e1h4X0K667c5WVXTXTf48a1ehtUtJ8V51SQjD1Vf+5ntu3dn7Vd5kDv++nRbV/qyDid3GiG31Ykpl5Gr07ssoVVoWantSuYkXMwNh8CcqT7x6DWtUxh/YnX/BjT+yN1zopaAauzYPWnSHGnTH0P6d+v9fm+NeLyDK0B9Ppk3L75xbiQzcE2qj4KFq1M/sTrMG+tN9lG17Xr791o2HZv29cF1GgRB1PFbI4vKwbqokqml3jrywKW6aRZUMVi1qUP7zXMCAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGNB/ThskBqzMS1oAAAAASUVORK5CYII=);
+        background-size: contain;
+        background-repeat: no-repeat;
+        background-position: center;
+    }
+
+
+    #bgimage{
+        color: blue;
+        background-color: red;
+        height: 300px;
+        width: 300px;
+        background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlSDMtqoK6j5th3RrVRv07wi6h7n18EPEiKQ&s);
+        background-size:  contain;
+        background-repeat: no-repeat;
+        background-position: center;
+
+    }
+
+    
+    </style>
+</head>
+<body>
+<!-- this is the icon div and image will be behind this icon with defined h and w -->
+    <div id="icon"></div>
+    <p>
+        background image <br>
+        background repeat - if same height width -decrease one see in browser inspect <br>
+        background-size : contain - keep the whole image in defined height and width, if the image is of large pixeld greaterbr
+        than height and width and a portion of it will only show in the web page, if contain not used
+
+        background-position - set the postion of image in the defined heigth and width block
+
+    </p>
+    <br><br><br>
+    <hr>
+
+
+
+
+    <div id="bgimage">icon</div>
+</body>
+</html>

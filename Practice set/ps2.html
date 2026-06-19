@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0px;
+            padding: 5px;
+        }
+        #first{
+            color: blue;
+            background-color: rgba(12, 190, 90, 0.2 );
+        }
+        #img{
+            height: 200px;
+            width: 300px;
+            color: white;
+            background-color: hotpink;
+            background-image: url(https://media.cnn.com/api/v1/images/stellar/prod/659586013-1493256312169740-2042398293693968717-n-slider.jpg?c=16x9&q=h_720,w_1280,c_fill);
+            /* size - contain will the fit the whole img in defined size(h and w) */
+            background-size: contain; 
+            background-repeat: no-repeat;
+            background-position: center;
+            /* background shorthand */
+            /* background: hotpink green
+            url(https://media.cnn.com/api/v1/images/stellar/prod/659586013-1493256312169740-2042398293693968717-n-slider.jpg?c=16x9&q=h_720,w_1280,c_fill)
+            no-repeat center ; */
+        }
+
+        main{
+            height: 500px;
+            /* width: 500px; if width not given it will take whole width just give the height */
+            background-color: blanchedalmond;
+        }
+
+    </style>
+</head>
+<body>
+    <header>
+    <h1>Div bar with background color with opacity</h1>
+    <div id="first">Text</div>
+    </header>
+    <hr>
+
+    <main>
+    <h1>Div block with background image</h1>
+    <p>the div block will have size(height and width) which is defined in css for text as well as image and everything</p>
+    <p>the text inside div will be foreground and img will be background given in css</p>
+    <p>the color will go for text and background color will go for background color img will always be in background of text</p>
+
+    <div id="img">This is the image of the earth in foreground text behind it is background image</div>
+    </main>
+
+
+    <footer>
+
+    </footer>
+</body>
+</html>

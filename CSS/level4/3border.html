@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>margin</title>
+    <style>
+        /* properties for all elements */
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        
+
+        /* properties for all in the same class */
+        .padding{
+            height: 50px;
+            width: 50px;
+            color: red;
+            padding: 10px; 
+            /* padding: 5px 10px 5px 10px; */
+            margin: 10px; 
+        
+
+        /* border for each button */
+        }
+        #pad1{
+            background-color: yellow;
+            border: 2px dashed red;
+            
+            
+        }
+        
+        #pad2{
+            background-color: green;
+            border: 2px dashed black; /*short hand method*/
+            
+        }
+        
+        #pad3{
+            background-color: wheat;
+            border: 2px dashed blue; /*short hand method*/
+            border-radius: 5px;
+
+        }
+        #pad4{
+            background-color: wheat;
+            border: 2px dashed blue; /*short hand method*/
+            border-radius: 5px 95px 5px 5px;
+            /* in clockwise direction */
+
+        }
+
+    </style>
+</head>
+<body>
+    
+
+
+    <p>padding and border increase the h and w of the element, but margin doesn't it is outside the elements</p>
+    <p>see in the inspect element of the browser of padding , margin and the border</p>
+    <div id = "pad1" class = "padding">Block</div>
+    <div id="pad2" class = "padding">Block</div>
+    <hr>
+
+
+    <h2>Border radius</h2>
+    <div id="pad3" class = "padding">Block</div>
+    <hr>
+    <h2>border design by different dimension of all sides</h2>
+    <div id="pad4" class = "padding">Block</div>
+</body>
+</html>

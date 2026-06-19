@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #container{
+            height: 500px;
+            background-color: lightcoral;
+            display: flex;
+            flex-direction: row;
+            justify-content: space-around;
+            align-items: center;
+            
+        
+        }
+        /* .box common properties to all and all the transition will be there
+        basic transition rules
+        need two or more states states */
+        /* 1. normal */
+        /* 2. hover or final  */
+        /* then give the transiton property in the main class or the common class */
+        .box{ 
+            height: 100px;
+            width: 100px;
+            background-color: yellowgreen;
+            border: 2px solid blue;
+            
+            transition-property: all;
+            transition-duration: 1s;
+            transition-timing-function: ease-in-out;
+            transition-delay: 1ms;
+        }
+
+        #box1:hover{
+            transform: rotatez(45deg);
+            /* can rotate in all x, y and z */
+
+        }
+
+        #box2:hover{
+            transform: scale(2);
+        }
+
+        #box3:hover{
+            transform: skew(15deg);
+        }
+
+        #box4:hover{
+            transform: translate(-50px, 50px);
+        }
+    </style>
+</head>
+<body>
+    <div id="container">
+    <div id="box1" class = 'box'>Rotate</div>
+    <div id="box2" class = 'box'>Scale</div>
+    <div id="box3" class = 'box'>Skew</div>
+    <div id="box4" class = 'box'>Translate</div>
+    </div>
+</body>
+</html>

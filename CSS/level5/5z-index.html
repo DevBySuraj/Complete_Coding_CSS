@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        .box1, .box2{
+            color:blue;
+            width: 90px;
+            height: 90px;
+            margin: 5px;
+            position: absolute;
+            text-align: center;
+        }
+
+
+        .box1{
+            z-index: 1;
+            background-color: hotpink;
+            border: 5px dashed red;
+            
+            
+        }
+        
+        .box2{
+            z-index: 2;
+            background-color: yellowgreen;
+            top: 45px;
+            left: 45px;
+            border: 5px dashed black;
+        }
+
+    </style>
+
+</head>
+<body>
+
+    <!-- can be applied on relative, absolute and fixed but not static(no top and left follow) -->
+    <div class = "box1">Box 1 z-index = 1</div>
+    <div  class = "box2">Box 2 r z-index = 2</div>
+
+</body>
+</html>

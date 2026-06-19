@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        .box{
+            color:blue;
+            background-color: hotpink;
+            width: 90px;
+            height: 90px;
+            margin: 5px;
+        }
+
+        /* positioning */
+        /* unitl top and left is defined positition will not be changed */
+        /* top and left are from the left side corner of the webpage in pixels */
+        #first{
+            /* where it is will be there */
+            position: static;
+        }
+        #second{
+            position: relative;
+            top: 10px;
+            left: 70px;
+        }
+        #third{
+            /* one layer above from the page and will move when scroll*/
+            position: absolute;
+            top: 10px;
+            left: 100px;
+        }
+
+        #fourth{
+            /* one layer above but will be fixed there will not move when scrol */
+            position: fixed;
+            top: 80px;
+            left: 300px;
+
+        }
+
+    </style>
+
+</head>
+<body>
+    <div id="first" class = "box">Box 1 static</div>
+    <div id="second" class = "box">Box 2 relative</div>
+    <div id="third" class = "box">Box 3 absolute</div>
+    <div id="fourth" class = "box">Box 4 fixed will not move when scroll</div>
+
+
+
+
+<hr>
+
+
+
+
+
+
+
+
+    <div class = "box">extra boxes</div>
+    <div class = "box">extra boxes</div>
+    <div class = "box">extra boxes</div>
+    <div class = "box">extra boxes</div>
+    <div class = "box">extra boxes</div>
+    <div class = "box">extra boxes</div>
+    <div class = "box">extra boxes</div>
+    <div class = "box">extra boxes</div>
+    <div class = "box">extra boxes</div>
+    <div class = "box">extra boxes</div>
+    <div class = "box">extra boxes</div>
+    <div class = "box">extra boxes</div>
+    <div class = "box">extra boxes</div>
+    <div class = "box">extra boxes</div>
+    <div class = "box">extra boxes</div>
+    <div class = "box">extra boxes</div>
+    <div class = "box">extra boxes</div>
+    <div class = "box">extra boxes</div>
+</body>
+</html>

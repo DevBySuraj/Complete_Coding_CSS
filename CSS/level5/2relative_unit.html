@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+
+        html{
+            font-size: 50px;
+        }
+        *{
+            
+            margin: 0;
+            padding: 0;
+        }
+        #first{
+            background-color: greenyellow;
+            /* h and w */
+            height: 500px;
+            width: 600px;
+
+
+            /* font size - em */
+            font-size: 30px;
+        }
+
+        #second{
+            background-color: brown;
+            /* h and w - % unit */
+            /* will maintain 50% when h and w of container chnages */
+            height: 50%;
+            width: 50%;
+
+            /* font size - em */
+            /* font-size: 2em; */
+
+            /* font size - rem  - will follow the root html size*/
+            font-size: 2rem;
+        }
+    </style>
+</head>
+<body>
+    Relative Units
+    <div id="first">
+        First
+        <div id="second">Second</div>
+        <!-- div a block level will occupy the outside div block whole size horizonatlly -->
+    </div>
+</body>
+</html>

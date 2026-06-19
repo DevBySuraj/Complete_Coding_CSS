@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+
+        *{
+            margin: 0;
+            padding: 0;
+        }
+
+        .block{
+            /* on highling the div block in the inspect it will not highlight the whole horizonatl spce but still act like a block level by default */
+            height:70px;
+            width:70px;
+            color: red;
+            background-color: greenyellow;
+            margin: 0px;
+            /* this is by default */
+            /* display: block; */
+
+            /* will make inline but can't set height and width, will take the content space only */
+            /* display: inline; */
+
+            /* will make inline while maintaining block level properties */
+            display: inline-block;
+        }
+
+        #id1{
+
+            /* will leave the space that element takes */
+            /* display: none; */
+
+            /* will hide the element but it will still be there */
+            visibility: hidden;
+        }
+
+
+
+    </style>
+</head>
+<body>
+
+
+        <div id="id1" class = "block">Block 1</div>
+        <div id="id2" class = "block">Block 2</div>
+        <div id="id3" class = "block">Block 3</div>
+        <!-- the spacing betwen three block is cause of div block in next line -->
+
+
+</body>
+</html>

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .psuedo{
+            height: 50px;
+            width: 150px;
+            background-color: lightblue;
+            color: white;
+            border: 2px solid black;
+            margin: 20px;
+            padding: 2px;
+            font-size: 20px;
+            border-radius: 5px;
+
+            /* all sets for all properties like widht, height fontisze each single one
+            we can specify manually also */
+            /* transition-property: height, width;  */
+            /* transition-property: all;  */
+            /* transition-duration: 0.5s; */
+            /* transition-timing-function: steps(3); */
+            /* transition-timing-function: ease-in-out; */
+            /* transition-delay: 0; */
+
+            /* shorthand */
+            transition: all 1s ease-in-out 1ms;
+            
+        }
+        .psuedo:hover{
+            height: 60px;
+            width: 170px;
+            background-color: blue;
+            /* transition-duration: 0.5s; */
+            font-size: 25px; 
+        }
+        .psuedo:active{
+            background-color: red;
+            /* transition-duration: 0.1s; */
+            /* transition-delay: 0s; */
+        }
+    </style>
+</head>
+<body>
+    <button class="psuedo">Click Me</button>
+
+    <h2 style="text-align:center" >Transition states</h2>
+    <p>transiton state is same as the one we saw in the video editing apps where we have to set a transition when a video or photos
+        end and another video or photos starts
+        <br>
+        <ul>
+            <li>if no transition then it will change from one state to another direclty which don't look good</li>
+            <li>we can solve this by the transition properties which manages the in between states from initial state
+                to the final state
+            </li>
+            <li>above is the example see the state change by:
+                <ul>
+                    <li>hovering the button</li>
+                    <li>clicking the button</li>
+                    <li>and the normal state</li>
+                </ul>
+            </li>
+        </ul>
+    </p>
+
+
+
+</body>
+</html>

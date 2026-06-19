@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Box</title>
+    <style>
+        /* properties for all elements */
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        
+
+        /* properties for all in the same class */
+        .pad_marg{
+            height: 50px;
+            width: 50px;
+            color: red;
+            padding: 10px; 
+            /* padding: 5px 10px 5px 10px; */
+            margin: 10px; 
+        
+
+        }
+        
+        #pad3{
+            background-color: wheat;
+            border: 5px dashed blue; /*short hand method*/
+            border-radius: 5px;
+            box-sizing: border-box;
+
+        }
+        #pad4{
+            background-color: wheat;
+            border: 5px dashed blue; /*short hand method*/
+            border-radius: 5px 15px 5px 5px;
+            /* in clockwise direction */
+            box-sizing: content-box;
+
+        }
+        h2{
+            color: blue;
+        }
+
+    </style>
+</head>
+<body>
+    
+
+    <h2>box sizing -  border box</h2>
+    <p>h and w are the final here border and padding will adjust</p>
+    <p>padding and border area will be inside the border only, content size will reduce</p>
+    <div id="pad3" class = "pad_marg">Block</div>
+    <hr>
+
+    <h2>box sizing - content box(by default)</h2>
+    <p>h and w are not final, size will increaes</p>
+    <p>padding and border area will increase the whole element size</p>
+    <div id="pad4" class = "pad_marg">Block</div>
+</body>
+</html>

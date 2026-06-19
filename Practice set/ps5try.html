@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+
+        *{
+            margin: 0;
+            padding: 0;
+        }
+
+        #container{
+            width: 400px;
+            height: 500px;
+            background-color: yellowgreen;
+            border: 2px dashed red;
+            margin: 5px;
+            position: fixed;
+            left: 1080px;
+        }
+
+        .inner{
+            height: 100%;
+            width: 100px;
+            display: inline-block;
+            margin: 5px;
+        }
+
+        #first{
+            background-color: yellow;
+            position: relative;
+            left: 50px;
+            z-index: 1;
+        }   
+        #second{
+            background-color: brown;
+            position: relative;
+            z-index: 2;
+        }
+        #third{
+            background-color:violet;
+            position: relative;
+            left: 20px;
+            z-index: 3;
+        }
+
+
+
+        .extrablock{
+            width: 100px;
+            height: 100px;
+            background-color: black;
+            margin: 5px;
+        }
+
+        #will_scroll{
+            position: absolute;
+            top: 100px;
+            left: 500px;
+            background-color: black;
+        }
+
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="#container"> block1</a><br>
+            <a href="#second"> block2</a><br>
+            <a href="#footer"> block3</a><br>
+        </nav>
+
+
+    </header>
+    <hr>
+
+
+
+
+
+    <main>
+        
+        <div id="container">
+
+            <div id="first" class = "inner"> block1</div>
+            <div id="second" class = "inner">block2</div>
+            <div id="third" class = "inner">block3</div>
+
+        </div>
+
+
+
+
+        <div id = "will_scroll" class="extrablock"></div>
+        <div class="extrablock"></div>
+        <div class="extrablock"></div>
+        <div class="extrablock"></div>
+        <div class="extrablock"></div>
+        <div class="extrablock"></div>
+        <div class="extrablock"></div>
+        <div class="extrablock"></div>
+        <div class="extrablock"></div>
+        <div class="extrablock"></div>
+        <div class="extrablock"></div>
+        <div class="extrablock"></div>
+        <div class="extrablock"></div>
+        <div class="extrablock"></div>
+        <div class="extrablock"></div>
+        <div class="extrablock"></div>
+        <div class="extrablock"></div>
+        <div class="extrablock"></div>
+        <div class="extrablock"></div>
+        <div class="extrablock"></div>
+        <div class="extrablock"></div>
+
+
+    </main>
+
+
+
+    <footer id = 'footer'>
+        <hr>
+
+
+        this is the footer block
+
+
+    </footer>
+</body>
+</html>

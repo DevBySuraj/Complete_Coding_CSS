@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #container{
+            width: 90%;
+            height: 25px;
+            background-color: white;
+            border: 2px solid black;
+            border-radius: 20px;
+            position: relative;
+            top: 100px;
+            left: 40px;
+        }
+
+        #bar{
+            background-color: red;
+            height: 100%;
+            width: 10%;
+            border-radius: 20px;
+            animation: myani;
+            animation-duration: 3s;
+            animation-timing-function: ease-in-out;
+            animation-delay: 50ms;
+
+            animation-iteration-count: infinite;
+            animation-direction: normal;
+        }
+
+        @keyframes myani {
+            0%{
+                width: 10%;
+            }
+            70%{
+                width: 80%;
+            }
+            95%{
+                width: 95%;
+            }
+            100%{
+                width: 100%;
+            }
+            
+        }
+    </style>
+    
+</head>
+<body>
+    <h2>Percentages used essential for smoothnnes and feasibility</h2>
+    <div id="container">
+        <div id="bar"></div>
+    </div>
+</body>
+</html>
